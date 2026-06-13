@@ -64,6 +64,12 @@ token_t get_next_token() {
     while (g_current_value == ' ' || g_current_value == '\t')
         read_char();
 
+    // skip comment
+    if (g_current_value == ';') {
+        while (g_current_value != '\n')
+            read_char();
+    }
+
     if (g_current_value == '\n') {
         token_t token = {.type = NEW_LINE, .value = g_current_value};
         read_char();

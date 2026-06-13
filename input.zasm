@@ -1,13 +1,13 @@
-ADD 9, 7
+ADD 9, 7 ; test
 SUB 8, 4
 ADD 5, 8
-LDI R2, 77
+LDI R2, 77 ; Hello world
 ADR R2, 23
 SUR R2, 5
 MUL 3, 6
 DIV 9, 3
 MOD 7, 2
-LDI R0, 20
+LDI R0, 20 ; test test
 LDI R1, 20 
 JMP 45
 LDI R0, 70
